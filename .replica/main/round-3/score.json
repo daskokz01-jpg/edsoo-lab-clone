@@ -1,0 +1,14 @@
+{
+  "round": 3,
+  "level": "faithful",
+  "pass": false,
+  "overall": 59.38,
+  "axes": {
+    "layout": 41.4,
+    "style": 96.1,
+    "pixels": 0,
+    "motion": 100
+  },
+  "clone": "http://localhost:8767/lab/",
+  "at": "2026-12-03T21:00:40.830Z"
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "axis": "layout",
+    "gain": 38.55,
+    "text": "**missing** · div .subject-card [144,176 284×175] (box) has no counterpart in yours. Same on 9 more: div .subject-card [448,176 284×175], div .subject-card [752,176 284×175], div .subject-card [144,371 284×175], ….",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "pixels",
+    "gain": 24.72,
+    "text": "**size** · yours is 390×2403, the reference 390×2528 (125px shorter); everything outside the overlap counts as differing pixels. This usually follows from the findings above — if not, check the root's height, min-height and padding.",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 16.69,
+    "text": "**layout** · 4 elements sit 144px too far right, starting at a [144,176 284×175]. Nothing before them changed size, so the spacing (margin / gap / padding) just before a differs.",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 12.87,
+    "text": "**layout** · 5 elements sit 43px too high, starting at a [39,292 284×175]. Likely cause: h1 \"Виртуальные лабораторные и практические работы …\" [39,102 312×174] is 29px shorter than the reference — fix that and these follow.",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "pixels",
+    "gain": 7.26,
+    "text": "**size** · yours is 1440×1494, the reference 1440×1516 (22px shorter); everything outside the overlap counts as differing pixels. This usually follows from the findings above — if not, check the root's height, min-height and padding.",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 6.63,
+    "text": "**layout** · 3 elements sit 78px too low, starting at a [39,1509 284×175]. Nothing before them changed size, so the spacing (margin / gap / padding) just before a differs.",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 4.42,
+    "text": "**missing** · a [39,2307 284×175] (link) with 1 thing inside (div .subject-card) has no counterpart in yours.",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 2.7,
+    "text": "**style** · div .subject-card [39,1509 284×175] — font-family none (yours Roboto) · font-size none (yours 16) · font-weight none (yours 400) · line-height none (yours normal) · color none (yours #000000) · background-image url(\"https://content.edsoo.ru/content/media/subject_cover/%D0%91%D0%B8%D0%BE%D0… (yours url(\"http://localhost:8767/assets/img/biology.jpg\")) · box-shadow none (yours #233c5033 1px 0px 8px 0px).",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.21,
+    "text": "**layout** · h1 \"Виртуальные лабораторные и практические работы …\" [39,1319 312×174] — 19px too far left, 59px too high, 38px too wide, 58px too short. Yours: [20,1260 350×116].",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.21,
+    "text": "**layout** · a [39,2094 284×175] — 14px too far right, 96px too low. Yours: [53,2190 284×175].",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.21,
+    "text": "**layout** · div .subject-card [39,1509 284×175] — 14px too far right, 117px too high. Yours: [53,1392 284×175].",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.09,
+    "text": "**layout** · h1 \"Виртуальные лабораторные и практические работы …\" [144,102 1152×58] — 144px too far right, 2px too low, 288px too narrow. Yours: [288,104 864×58].",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.09,
+    "text": "**layout** · h1 \"Виртуальные лабораторные и практические работы …\" [144,813 1152×58] — 144px too far right, 14px too high, 288px too narrow. Yours: [288,799 864×58].",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.09,
+    "text": "**layout** · a [752,887 284×175] — 160px too far left, 181px too low. Yours: [592,1068 284×175].",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 2.09,
+    "text": "**layout** · a [752,176 284×175] — 160px too far left, 197px too low. Yours: [592,373 284×175].",
+    "vps": [
+      "1440x900"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 1.66,
+    "text": "**extra** · yours has a [159,23 200×42] (link); the reference has nothing like it there. Same on 2 more: a [359,23 169×42], a [527,46 249×19].",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 1.02,
+    "text": "**style** · a [448,176 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/math.jpg\")). Same on 1 more: a [448,887 284×175].",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 1.02,
+    "text": "**style** · a [144,371 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/physics.jpg\")). Same on 1 more: a [144,1082 284×175].",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 1.02,
+    "text": "**style** · a [752,887 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/chemistry.jpg\")). Same on 1 more: a [752,176 284×175].",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 0.98,
+    "text": "**layout** · img <logo.svg> [54,23 203×38] — 11px too far right, 8px too high, 57px too wide. Yours: [65,15 260×38].",
+    "vps": [
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 0.76,
+    "text": "**style** · a [144,176 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/biology.jpg\")). Same on 1 more: a [144,887 284×175].",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 0.51,
+    "text": "**style** · a [144,584 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/webinar.jpg\")).",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "style",
+    "gain": 0.51,
+    "text": "**style** · a [144,1295 284×175] — background-image none (yours url(\"http://localhost:8767/assets/img/method_rec.jpg\")).",
+    "vps": [
+      "1440x900",
+      "390x844"
+    ]
+  },
+  {
+    "axis": "layout",
+    "gain": 0.5,
+    "text": "**layout** · img <logo.svg> [531,23 274×38] — 3px too far left, 25px too narrow. Yours: [527,23 249×38].",
+    "vps": [
+      "1440x900"
+    ]
+  }
+]
