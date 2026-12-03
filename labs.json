@@ -1,0 +1,555 @@
+{
+  "1": {
+    "name": "Биология",
+    "level": "ООО",
+    "items": [
+      {
+        "id": "1",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_01_NcZyt7c.png",
+        "title": "Определение зависимости фотосинтеза от условий окружающей среды"
+      },
+      {
+        "id": "2",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_02.png",
+        "title": "Плазмолиз и деплазмолиз в растительных клетках"
+      },
+      {
+        "id": "14",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_03.png",
+        "title": "Особенности развития высших споровых растений"
+      },
+      {
+        "id": "15",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_04.png",
+        "title": "Изучение анатомического строения растений на временных микропрепаратах"
+      },
+      {
+        "id": "16",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_05.png",
+        "title": "Определение основных семейств цветковых растений"
+      },
+      {
+        "id": "17",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_06.png",
+        "title": "Зависимость спиртового брожения дрожжей от условий окружающей среды"
+      },
+      {
+        "id": "18",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_07.png",
+        "title": "Влияние видов бактерий и режима их роста на получение продуктов молочнокислого брожения"
+      },
+      {
+        "id": "19",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_08.png",
+        "title": "Строение эукариотических (растительной, животной, грибной) и прокариотических (бактериальных) клеток"
+      },
+      {
+        "id": "20",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_09.png",
+        "title": "Сравнение одноклеточных организмов между собой"
+      },
+      {
+        "id": "21",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_10.png",
+        "title": "Изучение внешнего и внутреннего строения ракообразных"
+      },
+      {
+        "id": "22",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_11.png",
+        "title": "Описание млекопитающего животного по черепу"
+      },
+      {
+        "id": "23",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_12.png",
+        "title": "Определение белков, жиров и углеводов в пищевых продуктах"
+      },
+      {
+        "id": "24",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_13.png",
+        "title": "Изучение микроскопического строения тканей организма человека"
+      },
+      {
+        "id": "25",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio_14.png",
+        "title": "Выявление особенностей форменного состава крови человека в норме и при  патологии"
+      }
+    ]
+  },
+  "2": {
+    "name": "Физика",
+    "level": "ООО",
+    "items": [
+      {
+        "id": "3",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_01.png",
+        "title": "Изучение механического движения тела"
+      },
+      {
+        "id": "4",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_02.png",
+        "title": "Исследование различных видов сил. Экспериментальное определение величины гравитационной постоянной."
+      },
+      {
+        "id": "5",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_03.png",
+        "title": "Проверка закона сохранения импульса и закона сохранения энергии"
+      },
+      {
+        "id": "6",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_04.png",
+        "title": "Изучение механических колебаний"
+      },
+      {
+        "id": "7",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_05.png",
+        "title": "Исследование процессов перехода веществ из одного агрегатного состояния в другое"
+      },
+      {
+        "id": "8",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_06.png",
+        "title": "Изучение видов теплопередачи"
+      },
+      {
+        "id": "9",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_07.png",
+        "title": "Определение КПД простых механизмов и тепловой машины"
+      },
+      {
+        "id": "10",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_08.png",
+        "title": "Изучение последовательного и параллельного соединения проводников. Проверка закона Джоуля-Ленца"
+      },
+      {
+        "id": "11",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_08_T1ngank.png",
+        "title": "Изучение действия магнитного поля на проводник с током, изучение явления электромагнитной индукции"
+      },
+      {
+        "id": "12",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/phys_10.png",
+        "title": "Проверка закона отражения света и закона преломления света. Получение изображения с помощью линзы"
+      },
+      {
+        "id": "13",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/image_2021-12-23_01-52-00.png",
+        "title": "Изучение волновых свойств света: дисперсии, дифракции, интерференции и поляризации"
+      }
+    ]
+  },
+  "3": {
+    "name": "Математика",
+    "level": "ООО",
+    "items": [
+      {
+        "id": "26",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_01_resized.jpeg",
+        "title": "Построение графика линейной функции"
+      },
+      {
+        "id": "27",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_02_resized.jpeg",
+        "title": "Построение графика обратной пропорциональности"
+      },
+      {
+        "id": "28",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_03_resized.jpeg",
+        "title": "Арифметическая и геометрическая прогрессии"
+      },
+      {
+        "id": "29",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_04_resized.jpeg",
+        "title": "Развертки многогранников"
+      },
+      {
+        "id": "30",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_05_resized.jpeg",
+        "title": "Длина окружности и площадь круга"
+      },
+      {
+        "id": "31",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_06_resized.jpeg",
+        "title": "Координаты и векторы"
+      },
+      {
+        "id": "32",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_07_resized.jpeg",
+        "title": "Простые числа"
+      },
+      {
+        "id": "33",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_08_resized.jpeg",
+        "title": "Признаки делимости"
+      },
+      {
+        "id": "34",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_09_resized.jpeg",
+        "title": "Движение плоскости"
+      },
+      {
+        "id": "35",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_10_resized.jpeg",
+        "title": "Равновеликие и равносоставленные фигуры"
+      },
+      {
+        "id": "36",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_11_resized.jpeg",
+        "title": "Бесконечно убывающая геометрическая прогрессия"
+      },
+      {
+        "id": "37",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_12_resized.jpeg",
+        "title": "Подобие"
+      },
+      {
+        "id": "38",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mathematics_13_resized.jpeg",
+        "title": "Преобразования графиков функций"
+      }
+    ]
+  },
+  "4": {
+    "name": "Химия",
+    "level": "ООО",
+    "items": [
+      {
+        "id": "39",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_1_resized.jpeg",
+        "title": "Способы разделения смесей"
+      },
+      {
+        "id": "40",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_2_resized.jpeg",
+        "title": "Составление моделей молекул веществ и моделирование химических реакций с использованием молекулярного конструктора"
+      },
+      {
+        "id": "41",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_3_resized.jpeg",
+        "title": "Получение кислорода и изучение его свойств"
+      },
+      {
+        "id": "42",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_4_resized.jpeg",
+        "title": "Получение водорода и изучение его свойств"
+      },
+      {
+        "id": "43",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_5_resized.jpeg",
+        "title": "Решение экспериментальных задач по теме «Основные классы неорганических соединений»"
+      },
+      {
+        "id": "44",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_6_resized.jpeg",
+        "title": "Амфотерные соединения"
+      },
+      {
+        "id": "45",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_7_resized.jpeg",
+        "title": "Изучение окислительно-восстановительных реакций"
+      },
+      {
+        "id": "46",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_8_resized.jpeg",
+        "title": "Скорость химической реакции. Зависимость скорости от различных факторов"
+      },
+      {
+        "id": "47",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_9_resized.jpeg",
+        "title": "Электролитическая диссоциация"
+      },
+      {
+        "id": "48",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_10_resized.jpeg",
+        "title": "Гидролиз солей"
+      },
+      {
+        "id": "49",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_11_resized.jpeg",
+        "title": "Химическое равновесие, тепловой эффект химических реакций"
+      },
+      {
+        "id": "50",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_12_resized.jpeg",
+        "title": "Реакции ионного обмена в растворах электролитов. Решение экспериментальных задач"
+      },
+      {
+        "id": "51",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_13_resized.jpeg",
+        "title": "Железо и его соединения"
+      }
+    ]
+  },
+  "5": {
+    "name": "Химия",
+    "level": "СОО",
+    "items": [
+      {
+        "id": "52",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_1_resized_zfkKXoI.jpeg",
+        "title": "Получение этилена и изучение его свойств (10-11 класс)"
+      },
+      {
+        "id": "53",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_4_resized_hemBJMv.jpeg",
+        "title": "Изучение свойств одноосновных карбоновых кислот (10-11 класс)"
+      },
+      {
+        "id": "54",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_3_resized_3Abw7rh.jpeg",
+        "title": "Изучение ароматических карбоновых кислот (10-11 класс)"
+      },
+      {
+        "id": "55",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_6_resized_8O2Id9I.jpeg",
+        "title": "Сравнение свойств аммиака и аминов жирного ряда (10-11 класс)"
+      },
+      {
+        "id": "56",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_7_resized_hKYtvUI.jpeg",
+        "title": "Изучение свойств аминокислот (10-11 класс)"
+      },
+      {
+        "id": "57",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_8_resized_KnqkpV2.jpeg",
+        "title": "Исследование свойств коллоидных растворов (10-11 класс)"
+      },
+      {
+        "id": "58",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_12_resized_qBla2IF.jpeg",
+        "title": "Экспериментальное определение теплового эффекта образования кристаллогидратов из безводных солей (10-11 класс)"
+      },
+      {
+        "id": "59",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_9_resized_RcLvvmj.jpeg",
+        "title": "Изучение влияния температуры на скорость химической реакции (10-11 класс)"
+      },
+      {
+        "id": "60",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_2_resized_3h1IjqZ.jpeg",
+        "title": "Определение теплового эффекта реакции нейтрализации (10-11 класс)"
+      },
+      {
+        "id": "61",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_10_resized_ZJ4hylH.jpeg",
+        "title": "Влияние различных факторов на гидролиз солей  (10-11 класс)"
+      },
+      {
+        "id": "62",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_11_resized_vf1DTaV.jpeg",
+        "title": "Изучение окислительно-восстановительных реакций (10-11 класс)"
+      },
+      {
+        "id": "63",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_13_resized_faLsWlf.jpeg",
+        "title": "Изучение свойств простых веществ и соединений, образованных р-элементами (10-11 класс)"
+      },
+      {
+        "id": "64",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/chem_5_resized_hosKfXj.jpeg",
+        "title": "Изучение свойств простых веществ и соединений, образованных важнейшими d-элементами (10-11 класс)"
+      }
+    ]
+  },
+  "6": {
+    "name": "Биология",
+    "level": "СОО",
+    "items": [
+      {
+        "id": "65",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-1_g2miHRD.jpg",
+        "title": "Исследование каталитической активности ферментов в живых тканях (10-11 класс)"
+      },
+      {
+        "id": "66",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-2.jpg",
+        "title": "Определение содержания аскорбиновой кислоты (витамина C) в пищевых продуктах (10-11 класс)"
+      },
+      {
+        "id": "68",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-3.jpg",
+        "title": "Исследование изменений  хромосом при митотическом делении в клетках растений (10-11 класс)"
+      },
+      {
+        "id": "70",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-4.jpg",
+        "title": "Исследование нуклеиновых кислот, выделенных из клеток различных организмов (10-11 класс)"
+      },
+      {
+        "id": "71",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-5.jpg",
+        "title": "Изучение строения хромосом у животных (10-11 класс)"
+      },
+      {
+        "id": "72",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-6.jpg",
+        "title": "Обнаружение белков в биологических объектах путем проведения качественных реакций (10-11 класс)"
+      },
+      {
+        "id": "73",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-7.jpg",
+        "title": "Изучение строения и образования половых клеток (10-11 класс)"
+      },
+      {
+        "id": "74",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-8.jpg",
+        "title": "Решение генетических задач                  (10-11 класс)"
+      },
+      {
+        "id": "75",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-9.jpg",
+        "title": "Изучение современных методов биологических исследований (10-11 класс)"
+      },
+      {
+        "id": "76",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-10.jpg",
+        "title": "Изучение методов селекции организмов (10-11 класс)"
+      },
+      {
+        "id": "77",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-11_NiroxsL.jpg",
+        "title": "Исследование закономерностей модификационной изменчивости (10-11 класс)"
+      },
+      {
+        "id": "78",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-12.jpg",
+        "title": "Изучение гипотез происхождения жизни на Земле (10-11 класс)"
+      },
+      {
+        "id": "79",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-13.jpg",
+        "title": "Изучение критериев вида (10-11 класс)"
+      },
+      {
+        "id": "80",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/bio-14.jpg",
+        "title": "Составление цепей питания и построение экологических пирамид (10-11 класс)"
+      }
+    ]
+  },
+  "7": {
+    "name": "Математика",
+    "level": "СОО",
+    "items": [
+      {
+        "id": "81",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-1.jpg",
+        "title": "Решение задач с использованием свойств тригонометрических функций и их графиков (10-11 класс)"
+      },
+      {
+        "id": "82",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-2.jpg",
+        "title": "Решение задач с использованием свойств показательной функции и её графика (10-11 класс)"
+      },
+      {
+        "id": "83",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-3.jpg",
+        "title": "Решение задач с использованием свойств логарифмической функции и её графика (10-11 класс)"
+      },
+      {
+        "id": "84",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-4.jpg",
+        "title": "Решение задач с использованием свойств функций с модулем и их графиков (10-11 класс)"
+      },
+      {
+        "id": "85",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-5.jpg",
+        "title": "Решение задач с использованием свойств «кусочной» функции и её графика (10-11 класс)"
+      },
+      {
+        "id": "86",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-6.jpg",
+        "title": "Решение задач с использованием графика функции произвольного многочлена (10-11 класс)"
+      },
+      {
+        "id": "87",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-7.jpg",
+        "title": "Решение математических и прикладных задач с помощью производной (10-11 класс)"
+      },
+      {
+        "id": "88",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-8.jpg",
+        "title": "Решение задач на применение комплексных чисел (10-11 класс)"
+      },
+      {
+        "id": "89",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-9.jpg",
+        "title": "Решение математических и прикладных задач с применением интегралов (10-11 класс)"
+      },
+      {
+        "id": "90",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/mat-10.jpg",
+        "title": "Решение задач на нахождение площади сечения многогранников и тел вращения (10-11 класс)"
+      }
+    ]
+  },
+  "8": {
+    "name": "Физика",
+    "level": "СОО",
+    "items": [
+      {
+        "id": "91",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz1.jpg",
+        "title": "Изучение закона сохранения момента импульса (10-11 класс)"
+      },
+      {
+        "id": "92",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz2.jpg",
+        "title": "Движение тела по окружности под действием сил упругости и тяжести (10-11 класс)"
+      },
+      {
+        "id": "93",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz3.jpg",
+        "title": "Исследование зависимости давления в жидкости от скорости ее течения (10-11 класс)"
+      },
+      {
+        "id": "94",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz4.jpg",
+        "title": "Измерение модуля Юнга (10-11 класс)"
+      },
+      {
+        "id": "95",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz5.jpg",
+        "title": "Изучение свойств тлеющего разряда в газах при пониженном давлении (10-11 класс)"
+      },
+      {
+        "id": "96",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz6.jpg",
+        "title": "Последовательное и параллельное соединение конденсаторов. Эквивалентные схемы (10-11 класс)"
+      },
+      {
+        "id": "97",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz7.jpg",
+        "title": "Исследование явления резонанса напряжений и токов в цепях переменного тока (10-11 класс)"
+      },
+      {
+        "id": "98",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz8.jpg",
+        "title": "Определение спектральных границ чувствительности глаза человека с помощью дифракционной решётки (10-11 класс)"
+      },
+      {
+        "id": "99",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz9.jpg",
+        "title": "Изучение механических напряжений в моделях различных деталей в поляризованном свете (10-11 класс)"
+      },
+      {
+        "id": "100",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz10.jpg",
+        "title": "Изучение свойств электромагнитных волн (10-11 класс)"
+      },
+      {
+        "id": "101",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz11.jpg",
+        "title": "Изучение спектров разреженных газов (10-11 класс)"
+      },
+      {
+        "id": "102",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz12.jpg",
+        "title": "Дисперсия и цвет (10-11 класс)"
+      },
+      {
+        "id": "103",
+        "cover": "https://content.edsoo.ru/content/media/lab_cover/fiz13.jpg",
+        "title": "Изучение треков заряженных частиц (10-11 класс)"
+      }
+    ]
+  }
+}
