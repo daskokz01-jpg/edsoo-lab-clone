@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: edsoo-lab-clone
+    runtime: static
+    plan: free
+    buildCommand: echo "Static site"
+    staticPublishPath: ./
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
