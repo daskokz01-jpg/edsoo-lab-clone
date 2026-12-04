@@ -2,97 +2,48 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Биология — Виртуальные лабораторные работы</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Roboto,sans-serif;background:#fff;color:#000}
-.header{display:flex;align-items:center;padding:23px 159px;gap:0}
-.header-left{display:flex;align-items:center}
-.header-left img{padding-right:22.4px;height:38px}
-.header-center img{height:38px}
-.container{max-width:1152px;margin:0 auto;padding:0 144px}
-.back{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;margin:20px 0;text-decoration:none;color:#000}
-.back:hover{color:#1a73e8}
-h2{font-weight:400;font-size:20px;margin:20px 0}
-.items{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:40px}
-.item{display:block;width:284px;text-decoration:none;color:#000}
-.item-card{height:160px;border-radius:10px;background-size:cover;background-position:center;position:relative;box-shadow:1px 0 8px 0 rgba(35,60,80,0.2);margin-bottom:8px}
-.item-title{font-size:14px;line-height:1.4}
-</style>
+<link rel="stylesheet" href="../../../assets/css/web.css">
+<link rel="stylesheet" href="https://cdn.plyr.io/3.6.9/plyr.css">
 </head>
 <body>
-<header class="header">
-  <div class="header-left">
-    <a href="https://edu.gov.ru"><img src="../../assets/img/logo-minprosvet.png" alt=""></a>
-    <a href="http://instrao.ru"><img src="../../assets/img/ismo_logo2.png" alt=""></a>
-  </div>
-  <div class="header-center">
-    <a href="http://edsoo.ru"><img src="../../assets/img/logo.svg" alt=""></a>
-  </div>
+
+<header>
+<a href="https://edu.gov.ru"><img src="../../../assets/img/logo-minprosvet.png" class="header-left"></a>
+<a href="http://instrao.ru"><img src="../../../assets/img/ismo_logo2.png" class="header-left"></a>
+<a href="http://edsoo.ru"><img src="../../../assets/img/logo.svg" class="header-center"></a>
+<div class="header-right small-text"></div>
 </header>
-<main class="container">
-  <a href="../" class="back">← Биология</a>
-  <h2>Выберите лабораторную работу</h2>
-  <div class="items">
-    <a href="../item/65/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/65.jpg)"></div>
-      <div class="item-title">Исследование каталитической активности ферментов в живых тканях (10-11 класс)</div>
-    </a>
-    <a href="../item/66/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/66.jpg)"></div>
-      <div class="item-title">Определение содержания аскорбиновой кислоты (витамина C) в пищевых продуктах (10-11 класс)</div>
-    </a>
-    <a href="../item/68/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/68.jpg)"></div>
-      <div class="item-title">Исследование изменений  хромосом при митотическом делении в клетках растений (10-11 класс)</div>
-    </a>
-    <a href="../item/70/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/70.jpg)"></div>
-      <div class="item-title">Исследование нуклеиновых кислот, выделенных из клеток различных организмов (10-11 класс)</div>
-    </a>
-    <a href="../item/71/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/71.jpg)"></div>
-      <div class="item-title">Изучение строения хромосом у животных (10-11 класс)</div>
-    </a>
-    <a href="../item/72/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/72.jpg)"></div>
-      <div class="item-title">Обнаружение белков в биологических объектах путем проведения качественных реакций (10-11 класс)</div>
-    </a>
-    <a href="../item/73/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/73.jpg)"></div>
-      <div class="item-title">Изучение строения и образования половых клеток (10-11 класс)</div>
-    </a>
-    <a href="../item/74/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/74.jpg)"></div>
-      <div class="item-title">Решение генетических задач                  (10-11 класс)</div>
-    </a>
-    <a href="../item/75/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/75.jpg)"></div>
-      <div class="item-title">Изучение современных методов биологических исследований (10-11 класс)</div>
-    </a>
-    <a href="../item/76/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/76.jpg)"></div>
-      <div class="item-title">Изучение методов селекции организмов (10-11 класс)</div>
-    </a>
-    <a href="../item/77/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/77.jpg)"></div>
-      <div class="item-title">Исследование закономерностей модификационной изменчивости (10-11 класс)</div>
-    </a>
-    <a href="../item/78/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/78.jpg)"></div>
-      <div class="item-title">Изучение гипотез происхождения жизни на Земле (10-11 класс)</div>
-    </a>
-    <a href="../item/79/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/79.jpg)"></div>
-      <div class="item-title">Изучение критериев вида (10-11 класс)</div>
-    </a>
-    <a href="../item/80/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/80.jpg)"></div>
-      <div class="item-title">Составление цепей питания и построение экологических пирамид (10-11 класс)</div>
-    </a>
-  </div>
+
+<main>
+<h1><a href="/lab/" style="vertical-align:middle;margin-right:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M0 12l9-8v6h15v4h-15v6z"/></svg></a><span>Биология</span></h1>
+
+<script src="https://cdn.plyr.io/3.6.9/plyr.js"></script>
+<div class="container">
+<video controls crossorigin playsinline poster="">
+<source src="https://content.edsoo.ru/content/media/subject_video/motiv_biology_soo.mp4" type="video/mp4">
+</video>
+</div>
+<script>const player = new Plyr("video", {});</script>
+
+<h1>Выберите лабораторную работу</h1>
+<div class="items-container">
+<a href="/lab/item/65/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-1_g2miHRD.jpg);background-size:cover;"><div class="item-title">Исследование каталитической активности ферментов в живых тканях (10-11 класс)</div></div></a>
+<a href="/lab/item/66/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-2.jpg);background-size:cover;"><div class="item-title">Определение содержания аскорбиновой кислоты (витамина C) в пищевых продуктах (10-11 класс)</div></div></a>
+<a href="/lab/item/68/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-3.jpg);background-size:cover;"><div class="item-title">Исследование изменений  хромосом при митотическом делении в клетках растений (10-11 класс)</div></div></a>
+<a href="/lab/item/70/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-4.jpg);background-size:cover;"><div class="item-title">Исследование нуклеиновых кислот, выделенных из клеток различных организмов (10-11 класс)</div></div></a>
+<a href="/lab/item/71/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-5.jpg);background-size:cover;"><div class="item-title">Изучение строения хромосом у животных (10-11 класс)</div></div></a>
+<a href="/lab/item/72/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-6.jpg);background-size:cover;"><div class="item-title">Обнаружение белков в биологических объектах путем проведения качественных реакций (10-11 класс)</div></div></a>
+<a href="/lab/item/73/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-7.jpg);background-size:cover;"><div class="item-title">Изучение строения и образования половых клеток (10-11 класс)</div></div></a>
+<a href="/lab/item/74/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-8.jpg);background-size:cover;"><div class="item-title">Решение генетических задач                  (10-11 класс)</div></div></a>
+<a href="/lab/item/75/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-9.jpg);background-size:cover;"><div class="item-title">Изучение современных методов биологических исследований (10-11 класс)</div></div></a>
+<a href="/lab/item/76/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-10.jpg);background-size:cover;"><div class="item-title">Изучение методов селекции организмов (10-11 класс)</div></div></a>
+<a href="/lab/item/77/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-11_NiroxsL.jpg);background-size:cover;"><div class="item-title">Исследование закономерностей модификационной изменчивости (10-11 класс)</div></div></a>
+<a href="/lab/item/78/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-12.jpg);background-size:cover;"><div class="item-title">Изучение гипотез происхождения жизни на Земле (10-11 класс)</div></div></a>
+<a href="/lab/item/79/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-13.jpg);background-size:cover;"><div class="item-title">Изучение критериев вида (10-11 класс)</div></div></a>
+<a href="/lab/item/80/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/bio-14.jpg);background-size:cover;"><div class="item-title">Составление цепей питания и построение экологических пирамид (10-11 класс)</div></div></a>
+</div>
 </main>
 </body>
 </html>

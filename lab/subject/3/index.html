@@ -2,93 +2,47 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Математика — Виртуальные лабораторные работы</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Roboto,sans-serif;background:#fff;color:#000}
-.header{display:flex;align-items:center;padding:23px 159px;gap:0}
-.header-left{display:flex;align-items:center}
-.header-left img{padding-right:22.4px;height:38px}
-.header-center img{height:38px}
-.container{max-width:1152px;margin:0 auto;padding:0 144px}
-.back{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;margin:20px 0;text-decoration:none;color:#000}
-.back:hover{color:#1a73e8}
-h2{font-weight:400;font-size:20px;margin:20px 0}
-.items{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:40px}
-.item{display:block;width:284px;text-decoration:none;color:#000}
-.item-card{height:160px;border-radius:10px;background-size:cover;background-position:center;position:relative;box-shadow:1px 0 8px 0 rgba(35,60,80,0.2);margin-bottom:8px}
-.item-title{font-size:14px;line-height:1.4}
-</style>
+<link rel="stylesheet" href="../../../assets/css/web.css">
+<link rel="stylesheet" href="https://cdn.plyr.io/3.6.9/plyr.css">
 </head>
 <body>
-<header class="header">
-  <div class="header-left">
-    <a href="https://edu.gov.ru"><img src="../../assets/img/logo-minprosvet.png" alt=""></a>
-    <a href="http://instrao.ru"><img src="../../assets/img/ismo_logo2.png" alt=""></a>
-  </div>
-  <div class="header-center">
-    <a href="http://edsoo.ru"><img src="../../assets/img/logo.svg" alt=""></a>
-  </div>
+
+<header>
+<a href="https://edu.gov.ru"><img src="../../../assets/img/logo-minprosvet.png" class="header-left"></a>
+<a href="http://instrao.ru"><img src="../../../assets/img/ismo_logo2.png" class="header-left"></a>
+<a href="http://edsoo.ru"><img src="../../../assets/img/logo.svg" class="header-center"></a>
+<div class="header-right small-text"></div>
 </header>
-<main class="container">
-  <a href="../" class="back">← Математика</a>
-  <h2>Выберите лабораторную работу</h2>
-  <div class="items">
-    <a href="../item/26/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/26.jpeg)"></div>
-      <div class="item-title">Построение графика линейной функции</div>
-    </a>
-    <a href="../item/27/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/27.jpeg)"></div>
-      <div class="item-title">Построение графика обратной пропорциональности</div>
-    </a>
-    <a href="../item/28/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/28.jpeg)"></div>
-      <div class="item-title">Арифметическая и геометрическая прогрессии</div>
-    </a>
-    <a href="../item/29/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/29.jpeg)"></div>
-      <div class="item-title">Развертки многогранников</div>
-    </a>
-    <a href="../item/30/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/30.jpeg)"></div>
-      <div class="item-title">Длина окружности и площадь круга</div>
-    </a>
-    <a href="../item/31/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/31.jpeg)"></div>
-      <div class="item-title">Координаты и векторы</div>
-    </a>
-    <a href="../item/32/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/32.jpeg)"></div>
-      <div class="item-title">Простые числа</div>
-    </a>
-    <a href="../item/33/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/33.jpeg)"></div>
-      <div class="item-title">Признаки делимости</div>
-    </a>
-    <a href="../item/34/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/34.jpeg)"></div>
-      <div class="item-title">Движение плоскости</div>
-    </a>
-    <a href="../item/35/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/35.jpeg)"></div>
-      <div class="item-title">Равновеликие и равносоставленные фигуры</div>
-    </a>
-    <a href="../item/36/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/36.jpeg)"></div>
-      <div class="item-title">Бесконечно убывающая геометрическая прогрессия</div>
-    </a>
-    <a href="../item/37/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/37.jpeg)"></div>
-      <div class="item-title">Подобие</div>
-    </a>
-    <a href="../item/38/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/38.jpeg)"></div>
-      <div class="item-title">Преобразования графиков функций</div>
-    </a>
-  </div>
+
+<main>
+<h1><a href="/lab/" style="vertical-align:middle;margin-right:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M0 12l9-8v6h15v4h-15v6z"/></svg></a><span>Математика</span></h1>
+
+<script src="https://cdn.plyr.io/3.6.9/plyr.js"></script>
+<div class="container">
+<video controls crossorigin playsinline poster="">
+<source src="https://content.edsoo.ru/content/media/subject_video/motiv_math.mp4" type="video/mp4">
+</video>
+</div>
+<script>const player = new Plyr("video", {});</script>
+
+<h1>Выберите лабораторную работу</h1>
+<div class="items-container">
+<a href="/lab/item/26/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_01_resized.jpeg);background-size:cover;"><div class="item-title">Построение графика линейной функции</div></div></a>
+<a href="/lab/item/27/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_02_resized.jpeg);background-size:cover;"><div class="item-title">Построение графика обратной пропорциональности</div></div></a>
+<a href="/lab/item/28/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_03_resized.jpeg);background-size:cover;"><div class="item-title">Арифметическая и геометрическая прогрессии</div></div></a>
+<a href="/lab/item/29/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_04_resized.jpeg);background-size:cover;"><div class="item-title">Развертки многогранников</div></div></a>
+<a href="/lab/item/30/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_05_resized.jpeg);background-size:cover;"><div class="item-title">Длина окружности и площадь круга</div></div></a>
+<a href="/lab/item/31/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_06_resized.jpeg);background-size:cover;"><div class="item-title">Координаты и векторы</div></div></a>
+<a href="/lab/item/32/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_07_resized.jpeg);background-size:cover;"><div class="item-title">Простые числа</div></div></a>
+<a href="/lab/item/33/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_08_resized.jpeg);background-size:cover;"><div class="item-title">Признаки делимости</div></div></a>
+<a href="/lab/item/34/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_09_resized.jpeg);background-size:cover;"><div class="item-title">Движение плоскости</div></div></a>
+<a href="/lab/item/35/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_10_resized.jpeg);background-size:cover;"><div class="item-title">Равновеликие и равносоставленные фигуры</div></div></a>
+<a href="/lab/item/36/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_11_resized.jpeg);background-size:cover;"><div class="item-title">Бесконечно убывающая геометрическая прогрессия</div></div></a>
+<a href="/lab/item/37/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_12_resized.jpeg);background-size:cover;"><div class="item-title">Подобие</div></div></a>
+<a href="/lab/item/38/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mathematics_13_resized.jpeg);background-size:cover;"><div class="item-title">Преобразования графиков функций</div></div></a>
+</div>
 </main>
 </body>
 </html>

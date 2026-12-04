@@ -2,81 +2,44 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Математика — Виртуальные лабораторные работы</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Roboto,sans-serif;background:#fff;color:#000}
-.header{display:flex;align-items:center;padding:23px 159px;gap:0}
-.header-left{display:flex;align-items:center}
-.header-left img{padding-right:22.4px;height:38px}
-.header-center img{height:38px}
-.container{max-width:1152px;margin:0 auto;padding:0 144px}
-.back{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;margin:20px 0;text-decoration:none;color:#000}
-.back:hover{color:#1a73e8}
-h2{font-weight:400;font-size:20px;margin:20px 0}
-.items{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:40px}
-.item{display:block;width:284px;text-decoration:none;color:#000}
-.item-card{height:160px;border-radius:10px;background-size:cover;background-position:center;position:relative;box-shadow:1px 0 8px 0 rgba(35,60,80,0.2);margin-bottom:8px}
-.item-title{font-size:14px;line-height:1.4}
-</style>
+<link rel="stylesheet" href="../../../assets/css/web.css">
+<link rel="stylesheet" href="https://cdn.plyr.io/3.6.9/plyr.css">
 </head>
 <body>
-<header class="header">
-  <div class="header-left">
-    <a href="https://edu.gov.ru"><img src="../../assets/img/logo-minprosvet.png" alt=""></a>
-    <a href="http://instrao.ru"><img src="../../assets/img/ismo_logo2.png" alt=""></a>
-  </div>
-  <div class="header-center">
-    <a href="http://edsoo.ru"><img src="../../assets/img/logo.svg" alt=""></a>
-  </div>
+
+<header>
+<a href="https://edu.gov.ru"><img src="../../../assets/img/logo-minprosvet.png" class="header-left"></a>
+<a href="http://instrao.ru"><img src="../../../assets/img/ismo_logo2.png" class="header-left"></a>
+<a href="http://edsoo.ru"><img src="../../../assets/img/logo.svg" class="header-center"></a>
+<div class="header-right small-text"></div>
 </header>
-<main class="container">
-  <a href="../" class="back">← Математика</a>
-  <h2>Выберите лабораторную работу</h2>
-  <div class="items">
-    <a href="../item/81/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/81.jpg)"></div>
-      <div class="item-title">Решение задач с использованием свойств тригонометрических функций и их графиков (10-11 класс)</div>
-    </a>
-    <a href="../item/82/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/82.jpg)"></div>
-      <div class="item-title">Решение задач с использованием свойств показательной функции и её графика (10-11 класс)</div>
-    </a>
-    <a href="../item/83/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/83.jpg)"></div>
-      <div class="item-title">Решение задач с использованием свойств логарифмической функции и её графика (10-11 класс)</div>
-    </a>
-    <a href="../item/84/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/84.jpg)"></div>
-      <div class="item-title">Решение задач с использованием свойств функций с модулем и их графиков (10-11 класс)</div>
-    </a>
-    <a href="../item/85/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/85.jpg)"></div>
-      <div class="item-title">Решение задач с использованием свойств «кусочной» функции и её графика (10-11 класс)</div>
-    </a>
-    <a href="../item/86/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/86.jpg)"></div>
-      <div class="item-title">Решение задач с использованием графика функции произвольного многочлена (10-11 класс)</div>
-    </a>
-    <a href="../item/87/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/87.jpg)"></div>
-      <div class="item-title">Решение математических и прикладных задач с помощью производной (10-11 класс)</div>
-    </a>
-    <a href="../item/88/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/88.jpg)"></div>
-      <div class="item-title">Решение задач на применение комплексных чисел (10-11 класс)</div>
-    </a>
-    <a href="../item/89/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/89.jpg)"></div>
-      <div class="item-title">Решение математических и прикладных задач с применением интегралов (10-11 класс)</div>
-    </a>
-    <a href="../item/90/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/90.jpg)"></div>
-      <div class="item-title">Решение задач на нахождение площади сечения многогранников и тел вращения (10-11 класс)</div>
-    </a>
-  </div>
+
+<main>
+<h1><a href="/lab/" style="vertical-align:middle;margin-right:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M0 12l9-8v6h15v4h-15v6z"/></svg></a><span>Математика</span></h1>
+
+<script src="https://cdn.plyr.io/3.6.9/plyr.js"></script>
+<div class="container">
+<video controls crossorigin playsinline poster="">
+<source src="https://content.edsoo.ru/content/media/subject_video/motiv_math_soo.mp4" type="video/mp4">
+</video>
+</div>
+<script>const player = new Plyr("video", {});</script>
+
+<h1>Выберите лабораторную работу</h1>
+<div class="items-container">
+<a href="/lab/item/81/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-1.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием свойств тригонометрических функций и их графиков (10-11 класс)</div></div></a>
+<a href="/lab/item/82/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-2.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием свойств показательной функции и её графика (10-11 класс)</div></div></a>
+<a href="/lab/item/83/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-3.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием свойств логарифмической функции и её графика (10-11 класс)</div></div></a>
+<a href="/lab/item/84/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-4.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием свойств функций с модулем и их графиков (10-11 класс)</div></div></a>
+<a href="/lab/item/85/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-5.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием свойств «кусочной» функции и её графика (10-11 класс)</div></div></a>
+<a href="/lab/item/86/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-6.jpg);background-size:cover;"><div class="item-title">Решение задач с использованием графика функции произвольного многочлена (10-11 класс)</div></div></a>
+<a href="/lab/item/87/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-7.jpg);background-size:cover;"><div class="item-title">Решение математических и прикладных задач с помощью производной (10-11 класс)</div></div></a>
+<a href="/lab/item/88/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-8.jpg);background-size:cover;"><div class="item-title">Решение задач на применение комплексных чисел (10-11 класс)</div></div></a>
+<a href="/lab/item/89/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-9.jpg);background-size:cover;"><div class="item-title">Решение математических и прикладных задач с применением интегралов (10-11 класс)</div></div></a>
+<a href="/lab/item/90/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/mat-10.jpg);background-size:cover;"><div class="item-title">Решение задач на нахождение площади сечения многогранников и тел вращения (10-11 класс)</div></div></a>
+</div>
 </main>
 </body>
 </html>

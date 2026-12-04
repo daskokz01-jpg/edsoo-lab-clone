@@ -2,93 +2,47 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Физика — Виртуальные лабораторные работы</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Roboto,sans-serif;background:#fff;color:#000}
-.header{display:flex;align-items:center;padding:23px 159px;gap:0}
-.header-left{display:flex;align-items:center}
-.header-left img{padding-right:22.4px;height:38px}
-.header-center img{height:38px}
-.container{max-width:1152px;margin:0 auto;padding:0 144px}
-.back{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;margin:20px 0;text-decoration:none;color:#000}
-.back:hover{color:#1a73e8}
-h2{font-weight:400;font-size:20px;margin:20px 0}
-.items{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:40px}
-.item{display:block;width:284px;text-decoration:none;color:#000}
-.item-card{height:160px;border-radius:10px;background-size:cover;background-position:center;position:relative;box-shadow:1px 0 8px 0 rgba(35,60,80,0.2);margin-bottom:8px}
-.item-title{font-size:14px;line-height:1.4}
-</style>
+<link rel="stylesheet" href="../../../assets/css/web.css">
+<link rel="stylesheet" href="https://cdn.plyr.io/3.6.9/plyr.css">
 </head>
 <body>
-<header class="header">
-  <div class="header-left">
-    <a href="https://edu.gov.ru"><img src="../../assets/img/logo-minprosvet.png" alt=""></a>
-    <a href="http://instrao.ru"><img src="../../assets/img/ismo_logo2.png" alt=""></a>
-  </div>
-  <div class="header-center">
-    <a href="http://edsoo.ru"><img src="../../assets/img/logo.svg" alt=""></a>
-  </div>
+
+<header>
+<a href="https://edu.gov.ru"><img src="../../../assets/img/logo-minprosvet.png" class="header-left"></a>
+<a href="http://instrao.ru"><img src="../../../assets/img/ismo_logo2.png" class="header-left"></a>
+<a href="http://edsoo.ru"><img src="../../../assets/img/logo.svg" class="header-center"></a>
+<div class="header-right small-text"></div>
 </header>
-<main class="container">
-  <a href="../" class="back">← Физика</a>
-  <h2>Выберите лабораторную работу</h2>
-  <div class="items">
-    <a href="../item/91/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/91.jpg)"></div>
-      <div class="item-title">Изучение закона сохранения момента импульса (10-11 класс)</div>
-    </a>
-    <a href="../item/92/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/92.jpg)"></div>
-      <div class="item-title">Движение тела по окружности под действием сил упругости и тяжести (10-11 класс)</div>
-    </a>
-    <a href="../item/93/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/93.jpg)"></div>
-      <div class="item-title">Исследование зависимости давления в жидкости от скорости ее течения (10-11 класс)</div>
-    </a>
-    <a href="../item/94/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/94.jpg)"></div>
-      <div class="item-title">Измерение модуля Юнга (10-11 класс)</div>
-    </a>
-    <a href="../item/95/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/95.jpg)"></div>
-      <div class="item-title">Изучение свойств тлеющего разряда в газах при пониженном давлении (10-11 класс)</div>
-    </a>
-    <a href="../item/96/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/96.jpg)"></div>
-      <div class="item-title">Последовательное и параллельное соединение конденсаторов. Эквивалентные схемы (10-11 класс)</div>
-    </a>
-    <a href="../item/97/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/97.jpg)"></div>
-      <div class="item-title">Исследование явления резонанса напряжений и токов в цепях переменного тока (10-11 класс)</div>
-    </a>
-    <a href="../item/98/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/98.jpg)"></div>
-      <div class="item-title">Определение спектральных границ чувствительности глаза человека с помощью дифракционной решётки (10-11 класс)</div>
-    </a>
-    <a href="../item/99/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/99.jpg)"></div>
-      <div class="item-title">Изучение механических напряжений в моделях различных деталей в поляризованном свете (10-11 класс)</div>
-    </a>
-    <a href="../item/100/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/100.jpg)"></div>
-      <div class="item-title">Изучение свойств электромагнитных волн (10-11 класс)</div>
-    </a>
-    <a href="../item/101/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/101.jpg)"></div>
-      <div class="item-title">Изучение спектров разреженных газов (10-11 класс)</div>
-    </a>
-    <a href="../item/102/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/102.jpg)"></div>
-      <div class="item-title">Дисперсия и цвет (10-11 класс)</div>
-    </a>
-    <a href="../item/103/" class="item">
-      <div class="item-card" style="background-image:url(../../assets/covers/103.jpg)"></div>
-      <div class="item-title">Изучение треков заряженных частиц (10-11 класс)</div>
-    </a>
-  </div>
+
+<main>
+<h1><a href="/lab/" style="vertical-align:middle;margin-right:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M0 12l9-8v6h15v4h-15v6z"/></svg></a><span>Физика</span></h1>
+
+<script src="https://cdn.plyr.io/3.6.9/plyr.js"></script>
+<div class="container">
+<video controls crossorigin playsinline poster="">
+<source src="https://content.edsoo.ru/content/media/subject_video/motiv_physics_soo.mp4" type="video/mp4">
+</video>
+</div>
+<script>const player = new Plyr("video", {});</script>
+
+<h1>Выберите лабораторную работу</h1>
+<div class="items-container">
+<a href="/lab/item/91/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz1.jpg);background-size:cover;"><div class="item-title">Изучение закона сохранения момента импульса (10-11 класс)</div></div></a>
+<a href="/lab/item/92/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz2.jpg);background-size:cover;"><div class="item-title">Движение тела по окружности под действием сил упругости и тяжести (10-11 класс)</div></div></a>
+<a href="/lab/item/93/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz3.jpg);background-size:cover;"><div class="item-title">Исследование зависимости давления в жидкости от скорости ее течения (10-11 класс)</div></div></a>
+<a href="/lab/item/94/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz4.jpg);background-size:cover;"><div class="item-title">Измерение модуля Юнга (10-11 класс)</div></div></a>
+<a href="/lab/item/95/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz5.jpg);background-size:cover;"><div class="item-title">Изучение свойств тлеющего разряда в газах при пониженном давлении (10-11 класс)</div></div></a>
+<a href="/lab/item/96/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz6.jpg);background-size:cover;"><div class="item-title">Последовательное и параллельное соединение конденсаторов. Эквивалентные схемы (10-11 класс)</div></div></a>
+<a href="/lab/item/97/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz7.jpg);background-size:cover;"><div class="item-title">Исследование явления резонанса напряжений и токов в цепях переменного тока (10-11 класс)</div></div></a>
+<a href="/lab/item/98/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz8.jpg);background-size:cover;"><div class="item-title">Определение спектральных границ чувствительности глаза человека с помощью дифракционной решётки (10-11 класс)</div></div></a>
+<a href="/lab/item/99/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz9.jpg);background-size:cover;"><div class="item-title">Изучение механических напряжений в моделях различных деталей в поляризованном свете (10-11 класс)</div></div></a>
+<a href="/lab/item/100/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz10.jpg);background-size:cover;"><div class="item-title">Изучение свойств электромагнитных волн (10-11 класс)</div></div></a>
+<a href="/lab/item/101/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz11.jpg);background-size:cover;"><div class="item-title">Изучение спектров разреженных газов (10-11 класс)</div></div></a>
+<a href="/lab/item/102/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz12.jpg);background-size:cover;"><div class="item-title">Дисперсия и цвет (10-11 класс)</div></div></a>
+<a href="/lab/item/103/"><div class="item-card" style="background-image:url(https://content.edsoo.ru/content/media/lab_cover/fiz13.jpg);background-size:cover;"><div class="item-title">Изучение треков заряженных частиц (10-11 класс)</div></div></a>
+</div>
 </main>
 </body>
 </html>
