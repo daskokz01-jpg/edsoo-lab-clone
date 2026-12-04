@@ -1,0 +1,164 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+body {
+  background-color: #ffffff;
+  margin-left: 10%;
+  margin-right: 10%;
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  display: block;
+  height: 48px;
+  padding: 15px;
+  overflow: auto;
+}
+header .header-left {
+  float: left;
+  height: 80%;
+  padding-right: 2%;
+}
+@media screen and (max-width: 960px) {
+  header .header-left {
+    display: none;
+  }
+}
+header .header-center {
+  float: left;
+  height: 80%;
+  padding-right: 2%;
+}
+@media screen and (max-width: 400px) {
+  header .header-center {
+    width: 70%;
+  }
+}
+header .header-right {
+  float: right;
+  height: 100%;
+}
+@media screen and (max-width: 1085px) {
+  header .header-right {
+    display: none;
+  }
+}
+header div {
+  font-size: 12px;
+  line-height: 18px;
+  display: block;
+}
+
+main {
+  display: block;
+}
+main h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.items-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+}
+.items-container a {
+  text-decoration: none;
+  color: black;
+  box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+  border-radius: 10px;
+}
+
+.subject-card {
+  max-width: 284px;
+  max-height: 175px;
+  width: 284px;
+  height: 175px;
+  border-radius: 10px;
+}
+
+.item-card {
+  background-color: #777777;
+  border-radius: 10px;
+  height: 300px;
+  max-width: 300px;
+  min-width: 300px;
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+}
+.item-card .item-title {
+  padding: 10px;
+  background: lightgray;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  min-height: 88px;
+  max-height: 88px;
+}
+.item-card:hover {
+  box-shadow: 1px 0px 8px 5px rgba(255, 247, 0, 0.7);
+  transition: box-shadow 1s ease;
+}
+
+.item-card-wrapper {
+  position: relative;
+  text-decoration: none;
+  color: black;
+}
+
+.item-card-grade {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  background: #e7e7e7;
+  font-size: 13px;
+  font-weight: bolder;
+}
+
+.login-panel {
+  box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
+  padding: 20px;
+  width: 500px;
+  border-radius: 10px;
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  margin-left: -220px;
+}
+.login-panel h1 {
+  text-align: center;
+}
+.login-panel .login-button {
+  background-color: #477691;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border-width: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+.login-panel .buttons button {
+  float: right;
+}
+.login-panel .buttons span {
+  float: left;
+  padding-top: 10px;
+}
+.login-panel .buttons span a {
+  color: black;
+}
+
+.container {
+  margin: 20px auto;
+  max-width: 100%;
+}
+.plyr {
+  border-radius: 10px;
+  max-height: 400px;
+}

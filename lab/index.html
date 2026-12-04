@@ -2,66 +2,54 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Виртуальные лабораторные и практические работы</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Roboto,sans-serif;background:#fff;color:#000}
-.header{display:flex;align-items:center;padding:23px 159px;gap:0}
-.header-left{display:flex;align-items:center}
-.header-left img{padding-right:22.4px;height:38px}
-.header-center img{height:38px}
-.container{max-width:1152px;margin:0 auto;padding:0}
-h1{font-weight:600;font-size:24px;line-height:normal;margin:16px 0}
-.items-container{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:38px}
-.items-container>a{display:block;width:284px;height:175px;border-radius:10px;box-shadow:1px 0 8px 0 rgba(35,60,80,0.2);text-decoration:none;color:#000;font:400 16px/normal Roboto}
-.subject-card{width:284px;height:175px;border-radius:10px;background-size:cover;background-position:center;position:relative;overflow:hidden}
-.subject-card::after{content:attr(data-title);position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.6));color:#fff;padding:12px;font-size:16px;font-weight:400}
-a{color:inherit;text-decoration:none}
-@media(max-width:768px){
-  .header{padding:15px 20px;flex-wrap:wrap;justify-content:center}
-  .header-left img:nth-child(1),.header-left img:nth-child(2){display:none}
-  .header-center img{padding:0 5.6px}
-  .container{padding:0 20px}
-  .items-container{justify-content:center}
-}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Виртуальные лабораторные и практические работы на углубленном уровне основного общего образования</title>
+<link rel="stylesheet" href="../assets/css/web.css">
 </head>
 <body>
-<header class="header">
-  <div class="header-left">
-    <a href="https://edu.gov.ru"><img src="../assets/img/logo-minprosvet.png" alt="Министерство просвещения"></a>
-    <a href="http://instrao.ru"><img src="../assets/img/ismo_logo2.png" alt="ИСМО"></a>
-  </div>
-  <div class="header-center">
-    <a href="http://edsoo.ru"><img src="../assets/img/logo.svg" alt="Единое содержание общего образования"></a>
-  </div>
+
+<header>
+<a href="https://edu.gov.ru"><img src="../assets/img/logo-minprosvet.png" class="header-left"></a>
+<a href="http://instrao.ru"><img src="../assets/img/ismo_logo2.png" class="header-left"></a>
+<a href="http://edsoo.ru"><img src="../assets/img/logo.svg" class="header-center"></a>
+<div class="header-right small-text"></div>
 </header>
 
-<main class="container">
-  <h1>Виртуальные лабораторные и практические работы на углубленном уровне основного общего образования</h1>
-  <div class="items-container">
-    <a href="subject/1/"><div class="subject-card" style="background-image:url('../assets/img/biology.jpg')" data-title="Биология"></div></a>
-    <a href="subject/3/"><div class="subject-card" style="background-image:url('../assets/img/math.jpg')" data-title="Математика"></div></a>
-    <a href="subject/2/"><div class="subject-card" style="background-image:url('../assets/img/physics.jpg')" data-title="Физика"></div></a>
-    <a href="subject/4/"><div class="subject-card" style="background-image:url('../assets/img/chemistry.jpg')" data-title="Химия"></div></a>
-  </div>
-  <div class="items-container">
-    <a href="https://edsoo.ru/metodicheskie-rekomendaczii-k-virtualnym-laboratornym-i-prakticheskim-rabotam/"><div class="subject-card" style="background-image:url('../assets/img/webinar.jpg')" data-title="Цикл методических семинаров"></div></a>
-  </div>
+<main>
+<h1>Виртуальные лабораторные и практические работы на углубленном уровне основного общего образования</h1>
 
-  <h1>Виртуальные лабораторные и практические работы на углубленном уровне среднего общего образования</h1>
-  <div class="items-container">
-    <a href="subject/6/"><div class="subject-card" style="background-image:url('../assets/img/biology.jpg')" data-title="Биология"></div></a>
-    <a href="subject/7/"><div class="subject-card" style="background-image:url('../assets/img/math.jpg')" data-title="Математика"></div></a>
-    <a href="subject/8/"><div class="subject-card" style="background-image:url('../assets/img/physics.jpg')" data-title="Физика"></div></a>
-    <a href="subject/5/"><div class="subject-card" style="background-image:url('../assets/img/chemistry.jpg')" data-title="Химия"></div></a>
-  </div>
-  <div class="items-container">
-    <a href="https://edsoo.ru/metodicheskie-rekomendaczii-k-virtualnym-laboratornym-i-prakticheskim-rabotam-2/"><div class="subject-card" style="background-image:url('../assets/img/method_rec.jpg')" data-title="Методические рекомендации"></div></a>
-  </div>
+<div class="items-container">
+<a href="subject/1/" alt="Биология"><div class="subject-card" style="background-image:url('../assets/img/subjects/biology_ooo.jpg');background-size:cover;"></div></a>
+<a href="subject/3/" alt="Математика"><div class="subject-card" style="background-image:url('../assets/img/subjects/math_ooo.jpg');background-size:cover;"></div></a>
+<a href="subject/2/" alt="Физика"><div class="subject-card" style="background-image:url('../assets/img/subjects/physics_ooo.jpg');background-size:cover;"></div></a>
+<a href="subject/4/" alt="Химия"><div class="subject-card" style="background-image:url('../assets/img/subjects/chemistry_ooo.jpg');background-size:cover;"></div></a>
+</div>
+
+<br><br>
+
+<div class="items-container">
+<a href="https://edsoo.ru/metodicheskie-rekomendaczii-k-virtualnym-laboratornym-i-prakticheskim-rabotam/"><div class="subject-card" style="background-image:url('../assets/img/webinar.jpg');background-size:cover;"></div></a>
+</div>
+
+<br><br>
+
+<h1>Виртуальные лабораторные и практические работы на углубленном уровне среднего общего образования</h1>
+
+<div class="items-container">
+<a href="subject/6/" alt="Биология"><div class="subject-card" style="background-image:url('../assets/img/subjects/biology_soo.jpg');background-size:cover;"></div></a>
+<a href="subject/7/" alt="Математика"><div class="subject-card" style="background-image:url('../assets/img/subjects/math_soo.jpg');background-size:cover;"></div></a>
+<a href="subject/8/" alt="Физика"><div class="subject-card" style="background-image:url('../assets/img/subjects/physics_soo.jpg');background-size:cover;"></div></a>
+<a href="subject/5/" alt="Химия"><div class="subject-card" style="background-image:url('../assets/img/subjects/chemistry_soo.jpg');background-size:cover;"></div></a>
+</div>
+
+<br><br>
+
+<div class="items-container">
+<a href="https://edsoo.ru/metodicheskie-rekomendaczii-k-virtualnym-laboratornym-i-prakticheskim-rabotam-2/"><div class="subject-card" style="background-image:url('../assets/img/method_rec2.jpeg');background-size:cover;"></div></a>
+</div>
+
+<br><br>
+
 </main>
 </body>
 </html>
