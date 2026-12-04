@@ -1,5 +1,4 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
-
 body {
   background-color: #ffffff;
   margin-left: 10%;
@@ -42,9 +41,30 @@ header .header-right {
     display: none;
   }
 }
+header .header-user {
+  text-align: center;
+  float: right;
+  height: 100%;
+}
+header .header-user a {
+  color: black;
+  text-decoration: none;
+}
+@media screen and (max-width: 400px) {
+  header .header-user span {
+    display: none;
+  }
+  header .header-user svg {
+    margin-top: 6px;
+  }
+}
 header div {
   font-size: 12px;
   line-height: 18px;
+  display: block;
+}
+header div span {
+  font-size: 16px;
   display: block;
 }
 
@@ -68,13 +88,8 @@ main h1 {
   box-shadow: 1px 0px 8px 0px rgba(34, 60, 80, 0.2);
   border-radius: 10px;
 }
-
-.subject-card {
-  max-width: 284px;
-  max-height: 175px;
-  width: 284px;
-  height: 175px;
-  border-radius: 10px;
+.items-container a a:visited {
+  color: black;
 }
 
 .item-card {
@@ -98,6 +113,7 @@ main h1 {
   min-height: 88px;
   max-height: 88px;
 }
+
 .item-card:hover {
   box-shadow: 1px 0px 8px 5px rgba(255, 247, 0, 0.7);
   transition: box-shadow 1s ease;
@@ -133,15 +149,39 @@ main h1 {
 .login-panel h1 {
   text-align: center;
 }
+.login-panel .errorlist {
+  color: darkred;
+}
 .login-panel .login-button {
   background-color: #477691;
   color: white;
   text-decoration: none;
-  padding: 10px 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
   border-radius: 5px;
   border-width: 0;
   font-size: 16px;
   cursor: pointer;
+}
+.login-panel #id_role,
+.login-panel #id_new_password1,
+.login-panel #id_new_password2,
+.login-panel #id_username,
+.login-panel #id_email,
+.login-panel #id_password1,
+.login-panel #id_password2,
+.login-panel #id_password {
+  float: right;
+  width: 200px;
+  font-size: 18px;
+  border: solid 2px lightgray;
+  border-radius: 5px;
+  padding: 2px;
+}
+.login-panel #id_role {
+  width: 208px;
 }
 .login-panel .buttons button {
   float: right;
@@ -153,7 +193,58 @@ main h1 {
 .login-panel .buttons span a {
   color: black;
 }
+.login-panel form p .helptext {
+  display: none;
+}
+.login-panel form ul.errorlist {
+  display: block;
+}
+.login-panel form ul {
+  display: none;
+}
 
+.subject-card {
+  max-width: 284px;
+  max-height: 175px;
+  width: 284px;
+  height: 175px;
+  border-radius: 10px;
+}
+
+.recover_link {
+  margin-top: 55px;
+}
+.recover_link a {
+  color: black;
+}
+
+.reset-done-message {
+  text-align: center;
+}
+.reset-done-message a {
+  color: black;
+}
+
+.profile-buttons {
+  margin-top: 40px;
+}
+.profile-buttons .logout-link {
+  background-color: #477691;
+  color: white;
+  text-decoration: none;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  border-width: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=web.css.map */
+
+/* inline rules from the original subject page */
 .container {
   margin: 20px auto;
   max-width: 100%;

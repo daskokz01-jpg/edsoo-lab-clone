@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Построение графика линейной функции</title>
-<link rel="stylesheet" href="../../../assets/css/web.css">
+    <meta charset="UTF-8">
+    <title>Построение графика линейной функции</title>
+    <link href="../../../assets/css/web.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 
@@ -12,22 +12,26 @@
 <a href="https://edu.gov.ru"><img src="../../../assets/img/logo-minprosvet.png" class="header-left"></a>
 <a href="http://instrao.ru"><img src="../../../assets/img/ismo_logo2.png" class="header-left"></a>
 <a href="http://edsoo.ru"><img src="../../../assets/img/logo.svg" class="header-center"></a>
-<div class="header-right small-text"></div>
+
+    <div class="header-right small-text"></div>
+
+
 </header>
 
-<main>
-<div class="login-panel">
-<h1>Авторизация</h1>
-<form>
-<p><label for="id_username">Имя пользователя:</label><input type="text" name="username" id="id_username" maxlength="150" required></p>
-<p><label for="id_password">Пароль:</label><input type="password" name="password" id="id_password" required></p>
-<div class="buttons" style="margin-top:20px;overflow:auto;">
-<span><a href="../../recover/">Восстановить пароль</a></span>
-<button type="submit" class="login-button">Войти</button>
-</div>
-</form>
-<p style="margin-top:20px;text-align:center;"><a href="../../register/">Зарегистрироваться</a></p>
-</div>
-</main>
+    <div class="login-panel">
+    <h1>Авторизация</h1>
+    <form method="post">
+        <p><label for="id_username">Имя пользователя:</label> <input type="text" name="username" autofocus autocapitalize="none" autocomplete="username" maxlength="150" required id="id_username"></p>
+<p><label for="id_password">Пароль:</label> <input type="password" name="password" autocomplete="current-password" required id="id_password"></p>
+        <p class="buttons">
+            <button type="submit" class="login-button">Войти</button>
+            <span><a href="../../../accounts/signup/">Зарегистрироваться</a></span>
+        </p>
+    </form>
+    <div class="recover_link">
+        <a href="../../../accounts/reset_password/">Восстановить пароль</a>
+    </div>
+    </div>
+
 </body>
 </html>
